@@ -31,9 +31,8 @@ The objective is to demonstrate practical skills in **Python, SQL, Excel Automat
 
 # 🏗 Project Architecture
 
-> Replace with your architecture image
+<img width="1536" height="1024" alt="Architecture" src="https://github.com/user-attachments/assets/f941b3f6-8d4b-4b53-bf5e-561b350c8904" />
 
-![Architecture](images/architecture.png)
 
 ---
 
@@ -339,9 +338,10 @@ The API data is merged into the local product dataset before reporting.
 
 # 📊 Dashboard Preview
 
-> Replace with your dashboard screenshot.
+<img width="849" height="830" alt="Dashboard" src="https://github.com/user-attachments/assets/a03281af-b6b2-4c53-8c9d-ea57d6fba767" />
 
-![Dashboard](dashboard/dashboard_preview.png)
+
+
 
 ---
 
@@ -378,7 +378,7 @@ Detailed documentation is available in the **docs/** folder.
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/Sales-Performance-Dashboard.git
+git clone https://github.com/Sauravdas007/Sales-Performance-Dashboard.git
 ```
 
 Move into the project directory
@@ -438,9 +438,9 @@ python python/generate_report.py
 - Cloud Analytics
 - Data Science
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/Sauravdas007/
 
-LinkedIn: https://linkedin.com/in/yourprofile
+LinkedIn: https://www.linkedin.com/in/saurav-das-894046267/
 
 ---
 
