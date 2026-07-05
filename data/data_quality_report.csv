@@ -1,0 +1,7 @@
+Check,Status,Removed,Method
+Missing Values,Completed,,
+Duplicate Orders,,0.0,
+Invalid Dates,Removed,,
+Business Rules,Passed,,
+Category Validation,Completed,,
+Outlier Detection,,,IQR
